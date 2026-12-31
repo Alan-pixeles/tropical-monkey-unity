@@ -274,9 +274,9 @@ namespace TropicalMonkey.Player
         {
             _attachedVinePivot = vineHandle;
             _isRolling = false;
+            Velocity = Vector3.zero;
             _rb.useGravity = false;
             _rb.isKinematic = true;
-            Velocity = Vector3.zero;
         }
 
         private void ReleaseVineAndJump()
